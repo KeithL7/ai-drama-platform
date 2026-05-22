@@ -1,0 +1,48 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Maven
+target/
+*.class
+*.jar
+hs_err_pid*
+
+# Maven Wrapper - 仅提交脚本和 wrapper 配置,不提交下载的 Maven 本体和 jar
+.mvn/wrapper/maven-wrapper.jar
+.mvn/apache-maven-*/
+.mvn/maven.zip
+
+# Gradle
+.gradle/
+build/
+
+# Secret config
+application-secret.yml
+
+# Node
+node_modules/
+dist/
+.pnpm-store/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+application-local.yml
+
+# Docker - 数据卷绝对不提交
+.docker-data/
+docker/data/
+
+# 后端运行日志
+backend.log
+frontend.log

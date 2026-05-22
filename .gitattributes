@@ -1,0 +1,10 @@
+# Windows 脚本必须用 CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Unix shell 脚本必须用 LF
+*.sh text eol=lf
+mvnw text eol=lf
+
+# 其他文本文件按系统默认
+* text=auto

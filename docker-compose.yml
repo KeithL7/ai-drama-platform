@@ -1,0 +1,38 @@
+services:
+  postgres:
+    # pgvector/pgvector 镜像基于官方 postgres,预装了 vector 扩展
+    # ltree 和 pg_trgm 是 postgres 内置 contrib,直接 CREATE EXTENSION 即可
+    image: pgvector/pgvector:pg16
+    container_name: ai-drama-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ai_drama
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      TZ: Asia/Shanghai
+      PGTZ: Asia/Shanghai
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./docker/data/postgres:/var/lib/postgresql/data
+      - ./docker/init/postgres:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d ai_drama"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: ai-drama-redis
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./docker/data/redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
