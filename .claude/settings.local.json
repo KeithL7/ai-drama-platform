@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(docker --version)",
+      "Bash(docker compose *)",
+      "Bash(where docker *)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files/Docker/**)",
+      "mcp__ide__getDiagnostics",
+      "Bash(mkdir -p /c/Users/m1822/IdeaProjects/ai-drama-platform/platform-test/src/test/java/com/aidrama/test/common/config)",
+      "Bash(mkdir -p /c/Users/m1822/IdeaProjects/ai-drama-platform/platform-test/src/test/java/com/aidrama/test/common/exception)",
+      "Bash(mkdir -p /c/Users/m1822/IdeaProjects/ai-drama-platform/platform-test/src/test/java/com/aidrama/test/common/result)",
+      "Bash(./mvnw -pl platform-test test -Dorg.slf4j.simpleLogger.defaultLogLevel=warn)",
+      "Bash(./mvnw install *)",
+      "Bash(echo \"Exit code: $?\")",
+      "Bash(./mvnw -pl platform-test test)",
+      "Bash(./mvnw -pl platform-common,platform-test test -Dorg.slf4j.simpleLogger.defaultLogLevel=warn -DfailIfNoTests=false)",
+      "Bash(./mvnw -pl platform-test jacoco:report -Dorg.slf4j.simpleLogger.defaultLogLevel=warn)",
+      "Bash(./mvnw -pl platform-common,platform-test clean test jacoco:report -Dorg.slf4j.simpleLogger.defaultLogLevel=warn)",
+      "Bash(./mvnw -pl platform-common,platform-test org.jacoco:jacoco-maven-plugin:0.8.12:report -Dorg.slf4j.simpleLogger.defaultLogLevel=warn)",
+      "Bash(../../mvnw jacoco:report -Dorg.slf4j.simpleLogger.defaultLogLevel=warn)",
+      "Bash(/c/Users/m1822/IdeaProjects/ai-drama-platform/mvnw jacoco:report -Dorg.slf4j.simpleLogger.defaultLogLevel=warn)",
+      "Bash(./mvnw -pl platform-common,platform-test clean test jacoco:report -Dorg.slf4j.simpleLogger.defaultLogLevel=warn -Dmaven.test.failure.ignore=true)",
+      "Bash(/c/Users/m1822/IdeaProjects/ai-drama-platform/mvnw -pl platform-common,platform-test clean test jacoco:report -Dorg.slf4j.simpleLogger.defaultLogLevel=warn)",
+      "Bash(/c/Users/m1822/IdeaProjects/ai-drama-platform/mvnw -pl platform-common,platform-test clean test -Dorg.slf4j.simpleLogger.defaultLogLevel=warn)",
+      "Bash(/c/Users/m1822/IdeaProjects/ai-drama-platform/mvnw -pl platform-common jacoco:report -Dorg.slf4j.simpleLogger.defaultLogLevel=warn)",
+      "Bash(/c/Users/m1822/IdeaProjects/ai-drama-platform/mvnw -pl platform-common install -DskipTests -Dorg.slf4j.simpleLogger.defaultLogLevel=warn -q)",
+      "Bash(/c/Users/m1822/IdeaProjects/ai-drama-platform/mvnw -pl platform-test test -Dtest=\"MyBatisPlusMetaObjectHandlerIntegrationTest\" -DfailIfNoTests=false -Dorg.slf4j.simpleLogger.defaultLogLevel=warn)",
+      "Bash(/c/Users/m1822/IdeaProjects/ai-drama-platform/mvnw -pl platform-test test -Dtest=\"MyBatisPlusMetaObjectHandlerIntegrationTest\" -DfailIfNoTests=false)",
+      "Bash(/c/Users/m1822/IdeaProjects/ai-drama-platform/mvnw -pl platform-test test -Dtest=\"MyBatisPlusMetaObjectHandlerIntegrationTest#entityCanBePersistedAndRetrievedWithFilledTimestamps\" -DfailIfNoTests=false)",
+      "Bash(/c/Users/m1822/IdeaProjects/ai-drama-platform/mvnw -pl platform-common,platform-test clean test)",
+      "Bash(/c/Users/m1822/IdeaProjects/ai-drama-platform/mvnw -pl platform-common jacoco:report -Dorg.slf4j.simpleLogger.defaultLogLevel=warn -q)"
+    ]
+  }
+}
